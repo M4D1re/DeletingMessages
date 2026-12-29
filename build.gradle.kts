@@ -26,3 +26,10 @@ tasks.jar {
     duplicatesStrategy = DuplicatesStrategy.EXCLUDE
     exclude("**/module-info.class")
 }
+
+val resourcePack by tasks.registering(Zip::class) {
+    from("resource-pack")
+    archiveClassifier.set("pack")
+}
+
+tasks.assemble { dependsOn(resourcePack) }
