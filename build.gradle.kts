@@ -3,7 +3,7 @@ plugins {
 }
 
 group = "io.github.m4d1re"
-version = "1.0.0"
+version = "1.1.0"
 
 repositories {
     mavenCentral()
@@ -26,10 +26,3 @@ tasks.jar {
     duplicatesStrategy = DuplicatesStrategy.EXCLUDE
     exclude("**/module-info.class")
 }
-
-val resourcePack by tasks.registering(Zip::class) {
-    from("resource-pack")
-    archiveClassifier.set("pack")
-}
-
-tasks.assemble { dependsOn(resourcePack) }
