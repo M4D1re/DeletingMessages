@@ -1,11 +1,11 @@
-# DeletingMessages 1.1.0
+# DeletingMessages 1.1.1
 
 Модерация стандартного чата Purpur 26.3 с LuckPerms и NoChatReports. Подписи сообщений, клиентские моды и ресурс-пак не требуются.
 
 ## Установка
 
 1. Соберите проект с JDK 25 командой `./gradlew clean build` (Windows — `gradlew.bat clean build`).
-2. Остановите сервер. Замените старый JAR в `plugins` файлом `build/libs/DeletingMessages-1.1.0.jar`. Нужен LuckPerms с API 5.5. Оставьте NoChatReports включённым и проверьте, что его сборка поддерживает вашу версию сервера.
+2. Остановите сервер. Замените старый JAR в `plugins` файлом `build/libs/DeletingMessages-1.1.1.jar`. Нужен LuckPerms с API 5.5. Оставьте NoChatReports включённым и проверьте, что его сборка поддерживает вашу версию сервера.
 3. Запустите сервер. Красный ✖ видят участники групп LuckPerms `admin` и `administrator`, включая унаследованные группы в текущем контексте. OP сам по себе доступа не даёт. При нажатии права проверяются повторно.
 
 ## Как обновляется чат
