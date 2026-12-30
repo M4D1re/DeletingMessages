@@ -3,6 +3,7 @@ version: '1.0.0'
 main: io.github.m4d1re.deletingmessages.DeletingMessages
 api-version: '26.3'
 depend: [LuckPerms]
+softdepend: [NoChatReports]
 commands:
   dmdelete:
     description: Удалить сообщение по кнопке в чате
