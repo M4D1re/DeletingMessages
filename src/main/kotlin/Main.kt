@@ -54,6 +54,11 @@ class DeletingMessages : JavaPlugin(), Listener {
     }
 
     override fun onCommand(sender: CommandSender, command: Command, label: String, args: Array<out String>): Boolean {
+        if (sender is Player && args.singleOrNull() == "status") {
+            val access = if (isAdmin(sender)) "есть" else "нет"
+            sender.sendMessage("Доступ к удалению: $access. Строк в истории: ${history.size(sender.uniqueId)}.")
+            return true
+        }
         if (sender !is Player || !isAdmin(sender)) {
             sender.sendMessage("Нет прав на удаление сообщений.")
             return true

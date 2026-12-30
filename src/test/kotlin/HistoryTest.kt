@@ -37,6 +37,16 @@ class HistoryTest {
         assertEquals(listOf(null, null), history.delete(admin, second.id)[viewer]?.map { it.content })
     }
 
+    @Test fun statusCountsOnlyCurrentSession() {
+        assertEquals(0, history.size(viewer))
+        history.record(admin, first, "private")
+        assertEquals(0, history.size(viewer))
+        history.record(viewer, second, "public")
+        assertEquals(1, history.size(viewer))
+        history.forget(viewer)
+        assertEquals(0, history.size(viewer))
+    }
+
     @Test fun expiryAndDisconnect() {
         history.record(admin, first, "old")
         history.record(admin, second, "new")

@@ -42,6 +42,9 @@ internal class History<T : Any>(private val limit: Int = 50) {
     }
 
     @Synchronized
+    fun size(viewer: UUID): Int = sessions[viewer]?.size ?: 0
+
+    @Synchronized
     fun forget(viewer: UUID) {
         sessions.remove(viewer)
     }
