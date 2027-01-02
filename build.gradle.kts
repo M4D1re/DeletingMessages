@@ -3,7 +3,7 @@ plugins {
 }
 
 group = "io.github.m4d1re"
-version = "1.1.1"
+version = "1.2.0"
 
 repositories {
     mavenCentral()
